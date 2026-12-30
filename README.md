@@ -1,5 +1,4 @@
-# Customer_Shopping_Behavior_Analysis
-# 🛍️ Customer Shopping Behavior Analysis
+# 🛍️ Customer_Shopping_Behavior_Analysis
 
 ## 📌 1. Project Overview
 
@@ -11,7 +10,7 @@ This project demonstrates the complete data analytics workflow, from raw data lo
 
 ## 📂 2. Dataset
 
-**Dataset Name:** Customer Shopping Behavior Dataset
+**Dataset Name:** Customer_Shopping_Behavior_Dataset
 
 **File Name:** `customer_shopping_behavior.csv`
 
@@ -92,7 +91,7 @@ The Power BI dashboard provides an interactive view of customer shopping behavio
 
 **Dashboard Preview:**
 
-![Customer Shopping Behavior Dashboard](Screenshots/dashboard_preview.png)
+![Customer Shopping Behavior Dashboard](dashboard_preview.png)
 
 ## 📈 6. Results & Key Insights
 
@@ -131,9 +130,6 @@ Customer-Shopping-Behavior-Analysis/
 ├── Screenshots/
 │   └── dashboard_preview.png
 │
-├── Reports/
-│   └── project_report.pdf
-│
 ├── Presentation/
 │   └── project_presentation.pdf
 │
@@ -145,7 +141,7 @@ Customer-Shopping-Behavior-Analysis/
 ### Prerequisites
 - Python 3.x
 - Jupyter Notebook
-- PostgreSQL / MySQL / SQL Server
+- MySQL
 - Power BI Desktop
 
 ### Step 1: Clone the Repository
@@ -191,19 +187,11 @@ Refresh the data connection if required to explore the dashboard.
 
 Open the project report and Gamma presentation from their respective folders once added to the repository.
 
-## 🎯 9. Conclusion
-
-The Customer Shopping Behavior Analysis project demonstrates practical data analytics skills by combining Python, SQL, and Power BI.
-
-It provides experience in handling real-world datasets, performing data cleaning, analyzing customer behavior, writing SQL queries, and developing interactive dashboards.
-
-The project showcases the ability to convert raw data into meaningful insights that can support better business decisions.
-
-## 👩‍💻 10. Author
+## 👩‍💻 9. Author
 
 **GitHub:** [Namrata274](https://github.com/Namrata274)
 
-**Project:** Customer Shopping Behavior Analysis
+**Project:** Customer_Shopping_Behavior_Analysis
 
 **Skills:** Python | SQL | Power BI | Data Cleaning | EDA | Data Visualization
 

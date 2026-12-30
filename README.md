@@ -34,7 +34,7 @@ The dataset contains customer shopping information used to explore purchasing be
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
 | SQL | Database querying and analysis |
-| PostgreSQL / MySQL / SQL Server | Database management |
+| MySQL | Database management |
 | Power BI | Interactive dashboard creation |
 | Gamma | Project presentation |
 | Jupyter Notebook | Python development |
